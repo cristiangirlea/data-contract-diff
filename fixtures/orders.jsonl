@@ -1,0 +1,3 @@
+{"id": "synthetic-1", "status": "new", "quantity": 2, "note": null}
+{"id": "synthetic-2", "status": "SECRET-LOOKING-VALUE", "quantity": 1.5}
+{"status": "paid", "SECRET-LOOKING-KEY": true}

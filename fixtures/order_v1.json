@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic order",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "status": {"type": "string", "enum": ["new", "paid", "shipped"]},
+    "quantity": {"type": "integer"},
+    "note": {"type": ["string", "null"]}
+  }
+}

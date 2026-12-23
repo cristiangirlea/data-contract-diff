@@ -1,0 +1,13 @@
+{
+  "title": "Synthetic order, reordered and re-described",
+  "description": "Accepts exactly the same values as order_v1.json",
+  "properties": {
+    "note": {"type": ["null", "string"], "description": "Free text"},
+    "quantity": {"type": "integer"},
+    "status": {"enum": ["shipped", "new", "paid"]},
+    "id": {"type": "string"}
+  },
+  "required": ["status", "id"],
+  "additionalProperties": false,
+  "type": "object"
+}
